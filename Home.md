@@ -59,7 +59,9 @@ Endpoint listesi tablosunda yer alan endpoint adreslerinin URL adresi: **https:/
 
 |Key|Value Açıklama|
 |---|---|
-| name | Alfanümerik olarak sunucu adı alanı |
+| username | Sunucu kullanıcı adı (eğer root seçilirse alt kullanıcı açmaz) |
+| password | Sunucu kullanıcı şifresi |
+| name | Alfanümerik olarak sunucu adı |
 | os_id | İşletim sistemi ID. Eğer hazır uygulama kurulacaksa 0 olmalı |
 | app_id | Hazır uygulama ID. Eğer işletim sistemi kurulacaksa 0 olmalı |
 | package_id | Oluşturulacak sunucu için paket ID numarasıdır |
