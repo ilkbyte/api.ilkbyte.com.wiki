@@ -1,3 +1,5 @@
+## API geliştirilme aşamasında Pre-Alpha versiyonunda olup kesinlikle production ortamında kullanılmamalıdır.
+
 ## Genel Bakış
 
 Doküman api.ilkbyte.com kullanımı için hazırlanmış Türkçe bir kaynaktır.  İnternet teknolojilerinde her şeyin tamamen Türkçe karşılığı olmadığından geliştiriciler tarafından “Bu ne demektir?” sorusunu sordurmamak adına İngilizce terimler ile doküman hazırlanmıştır. 
