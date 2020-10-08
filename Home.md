@@ -67,7 +67,7 @@ Endpoint listesi tablosunda yer alan endpoint adreslerinin URL adresi: **https:/
 | os_id | İşletim sistemi ID. Eğer hazır uygulama kurulacaksa 0 olmalı |
 | app_id | Hazır uygulama ID. Eğer işletim sistemi kurulacaksa 0 olmalı |
 | package_id | Oluşturulacak sunucu için paket ID numarasıdır |
-| sshkey | Public SSH anahtarı clear-text olarak gönderilir. Birden fazla için virgül kullanılır. |	
+| sshkey | Public SSH anahtarı clear-text olarak gönderilir. Birden fazla için birebir aynı parametre birden fazla kullanılabilir |	
 
 Yukarıda yer alan parametreler arasında ID numaralarına **/server/create** endpoint adresinden erişebilirsiniz. Hesaba kayıtlı SSH anahtarları API üzerinden görüntülenemez ve seçilemez. Bu nedenle ssh anahtarlarınızı clear-text olarak sshkey parametresi ile göndermeniz gerekir.
 
